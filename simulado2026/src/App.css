@@ -20,7 +20,7 @@
   gap: 20px;
 }
 
-/* Cabeçalho */
+
 .cabecalho {
   background: #ffffff;
   padding: 20px;
@@ -38,7 +38,7 @@
   font-size: 2.2rem;
 }
 
-/* Cartões base */
+
 .box {
   background: #ffffff;
   padding: 20px;
@@ -48,7 +48,7 @@
   gap: 16px;
 }
 
-/* Busca e Chips */
+
 .form-busca {
   display: flex;
   gap: 10px;
@@ -72,6 +72,7 @@
   color: #FFFFFF;
   font-weight: bold;
   cursor: pointer;
+ 
 }
 
 .chips {
@@ -89,10 +90,6 @@
   cursor: pointer;
 }
 
-.chips button:hover {
-  border-color: #483DAD;
-  color: #483DAD;
-}
 
 .aviso {
   text-align: center;
@@ -100,7 +97,7 @@
   font-weight: 500;
 }
 
-/* Clima Atual */
+
 .topo-atual {
   display: flex;
   justify-content: space-between;
@@ -136,7 +133,7 @@
   font-size: 0.9rem;
 }
 
-/* Previsão 10 dias */
+
 .grade-dias {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));

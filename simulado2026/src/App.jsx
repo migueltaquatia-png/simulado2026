@@ -1,7 +1,6 @@
 import { useState } from "react";
 import "./App.css";
 
-// 1.1. Camada de configuração
 const CONFIG = {
   nomePortal: "Sol Chuva",
   logo: "data:image/svg+xml;utf8," + encodeURIComponent(`
@@ -14,7 +13,7 @@ const CONFIG = {
   chips: ["Florianópolis", "São Paulo", "Rio de Janeiro"],
 };
 
-// Códigos WMO simplificados (acesso direto pelo número)
+
 const WMO = {
   0: { desc: "Céu limpo", icone: "☀️" },
   1: { desc: "Predominantemente limpo", icone: "🌤️" },
@@ -39,7 +38,7 @@ const WMO = {
   99: { desc: "Tempestade com granizo intenso", icone: "⛈️" },
 };
 
-// Dados das cidades
+
 const CIDADES = [
   {
     id: 1,
@@ -177,13 +176,13 @@ export function App() {
   return (
     <div className="pagina">
       <div className="container">
-        {/* Cabeçalho */}
+        
         <header className="cabecalho">
           <img src={CONFIG.logo} alt="solchuva.svg" />
           <h1>{CONFIG.nomePortal}</h1>
         </header>
 
-        {/* Busca e Chips */}
+        
         <section className="box">
           <form className="form-busca" onSubmit={handleSubmit}>
             <input
@@ -212,10 +211,10 @@ export function App() {
           {aviso && <p className="aviso">{aviso}</p>}
         </section>
 
-        {/* Resultado */}
+       
         {dados && climaAtual && (
           <>
-            {/* Clima Atual */}
+           
             <section className="box">
               <div className="topo-atual">
                 <div>
@@ -239,7 +238,7 @@ export function App() {
               </div>
             </section>
 
-            {/* Previsão 10 dias */}
+            
             <section className="box">
               <h3>Previsão para os próximos 10 dias</h3>
               <div className="grade-dias">
